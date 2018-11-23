@@ -1,8 +1,8 @@
 Cacic2018 cuenta con diferentes servicios REST que implementan las funciones básicas de persistencia en la base de datos CRUD(create,read,update,delete) y funcionalidades especificas del sistema:
 
-### UserREST
+## UserREST
 
-**GET**   
+### **GET**   
 /user   
 /user/{id}  
 
