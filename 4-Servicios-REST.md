@@ -34,8 +34,7 @@ Cacic2018 cuenta con diferentes servicios REST que implementan las funciones bá
 /work   
 /work/{id} 
 /getWorksbyAutor/{id}  _Obtener todos los trabajos de un autor(id)_  
-/getWorksReviewedByEvaluador/{id} _Obtener todos los trabajos revisados por un Evaluador_  
-
+/getWorksReviewedByEvaluador/{id}?start_date=yyyy-MM-dd&end_date=yyyy-MM-dd _Obtener todos los trabajos revisados por un Evaluador_
 ### POST      
 /work (category_id: Artículo, Poster o Resumen)   
 `{  
@@ -47,6 +46,7 @@ Cacic2018 cuenta con diferentes servicios REST que implementan las funciones bá
 
 ### PUT    
 /work/{id}  
+/work/setWorkAsReviewed/{id}
 
 ### DELETE    
 /work  
