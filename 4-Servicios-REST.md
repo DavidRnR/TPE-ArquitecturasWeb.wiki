@@ -2,11 +2,11 @@ Cacic2018 cuenta con diferentes servicios REST que implementan las funciones bá
 
 ## UserREST
 
-### **GET**   
+### GET   
 /user   
 /user/{id}  
 
-**POST**    
+### POST    
 /user  
 `{
     "dni": "24568418",
@@ -21,22 +21,22 @@ Cacic2018 cuenta con diferentes servicios REST que implementan las funciones bá
     "work_id": "32",
 }`
 
-**PUT**    
+### PUT    
 /user  
 
-**DELETE**    
+### DELETE    
 /user    
 
 
-### WorkREST
+## WorkREST
 
-**GET**   
+### GET   
 /work   
 /work/{id} 
 /getWorksbyAutor/{id}  _Obtener todos los trabajos de un autor(id)_  
 /getWorksReviewedByEvaluador/{id} _Obtener todos los trabajos revisados por un Evaluador_  
 
-**POST**    
+### POST      
 /work    
 `{
     "name": "Javascript 2018",
@@ -44,3 +44,9 @@ Cacic2018 cuenta con diferentes servicios REST que implementan las funciones bá
     "category_id": "1", (Artículo, Poster o Resumen)
     "keyWords": [2,6,5]
 }`
+
+### PUT    
+/work  
+
+### DELETE    
+/work  
