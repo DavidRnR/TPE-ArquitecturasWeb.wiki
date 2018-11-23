@@ -22,7 +22,7 @@ Cacic2018 cuenta con diferentes servicios REST que implementan las funciones bá
 }`
 
 ### PUT    
-/user  
+/user/{id}  
 
 ### DELETE    
 /user    
@@ -46,7 +46,7 @@ Cacic2018 cuenta con diferentes servicios REST que implementan las funciones bá
 }`
 
 ### PUT    
-/work  
+/work/{id}  
 
 ### DELETE    
 /work  
