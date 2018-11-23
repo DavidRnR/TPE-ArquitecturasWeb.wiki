@@ -37,12 +37,12 @@ Cacic2018 cuenta con diferentes servicios REST que implementan las funciones bá
 /getWorksReviewedByEvaluador/{id} _Obtener todos los trabajos revisados por un Evaluador_  
 
 ### POST      
-/work    
-`{
-    "name": "Javascript 2018",
-    "created": "2018-11-04",
-    "category_id": "1", (Artículo, Poster o Resumen)
-    "keyWords": [2,6,5]
+/work (category_id: Artículo, Poster o Resumen)   
+`{  
+    "name": "Javascript 2018",  
+    "created": "2018-11-04",  
+    "category_id": "1",   
+    "keyWords": [2,6,5]  
 }`
 
 ### PUT    
