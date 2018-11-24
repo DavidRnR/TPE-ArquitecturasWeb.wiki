@@ -3,6 +3,8 @@
 
 ### Como se explica en la Wiki de deployment, la aplicación está deployada y puede testearse sin necesidad de bajar el código.
 
+***
+
 ## Requerimientos para correr localmente:
 <ol>
     <li>Java 8</li>
