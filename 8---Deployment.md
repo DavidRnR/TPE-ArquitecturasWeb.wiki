@@ -2,7 +2,7 @@ Se decidió deployar tanto las aplicaciones como la base de datos en servidores 
 
 ## La aplicación Cacic2018 y el Microservicio están deployados en jelastic.
 ## La base de datos está deployada en Hekoru.
-
+_Aclaración: debido a que están deployados en servicios gratuitos, los request pueden tardar._
 ### Jelastic Cacic2018: 
 [URL](http://node24463-cacic2018.jelastic.saveincloud.net/Cacic2018/)  
 [API REST - Todos los Usuarios](http://node24463-cacic2018.jelastic.saveincloud.net/Cacic2018/api/user)  
