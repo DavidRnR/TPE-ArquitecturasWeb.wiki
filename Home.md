@@ -11,10 +11,9 @@
 </ol>
 
 ## Repositorios:
-<ol>
-    <li>Cacic2018: [Link](https://github.com/DavidRnR/TPE-ArquitecturasWeb)</li>
-    <li>MicroServicio: [Link](https://github.com/DavidRnR/TPE-Arq-Microservice.git) </li>
-</ol>
+   1. Cacic2018: [Link](https://github.com/DavidRnR/TPE-ArquitecturasWeb)
+   2. MicroServicio: [Link](https://github.com/DavidRnR/TPE-Arq-Microservice.git) 
+
 ## Instrucciones:
 <ol>
     <li>Abrir Eclipse</li>
