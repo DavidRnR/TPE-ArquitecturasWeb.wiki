@@ -1,7 +1,7 @@
 # Trabajo Especial - Arquitecturas WEB
 ##  Martín, Carlos David - TUDAI 2018
 
-## Como se explica en la Wiki de deployment, la aplicación está deployada y puede testearse ahí sin necesidad de bajar el código.
+### Como se explica en la Wiki de deployment, la aplicación está deployada y puede testearse sin necesidad de bajar el código.
 
 ## Requerimientos para correr localmente:
 <ol>
